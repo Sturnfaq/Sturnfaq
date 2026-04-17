@@ -1,0 +1,71 @@
+body {
+    font-family: Arial;
+    background: #000000;
+    color: white;
+}
+
+.navbar {
+    top: 0;
+}
+
+.nav-logo {
+    text-align: center;
+}
+
+.nav-logo img {
+    height: 150px;   /* adjust this */
+    width: auto;    /* keeps aspect ratio */
+}
+
+h2 {
+    text-align: center;
+}
+
+.answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.3s ease;
+
+    margin-top: 8px;
+    padding: 0 8px;
+    line-height: 1.6;
+    color: #cbd5f5;
+}
+
+.faq.active .answer {
+    max-height: 200px;
+    padding-top: 10px;
+    padding-bottom: 5px;
+    border-top: 1px solid #334155;
+}
+
+
+/* Each FAQ card */
+.faq {
+    max-width: 700px;
+    margin: 15px auto;
+    padding: 18px 20px;
+
+    background: #1e293b;
+    border-radius: 12px;
+    border: 1px solid #334155;
+
+    transition: 0.3s;
+}
+
+.faq:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+
+    color: #f12906;
+    font-size: 18px;
+
+    text-shadow: 0 0 8px rgba(235, 50, 4, 0.6);
+}
